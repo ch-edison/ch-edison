@@ -101,7 +101,7 @@ Ingeniero en Sistemas con experiencia construyendo software fullstack para empre
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ch-edison&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ch-edison&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch-edison&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
